@@ -8,7 +8,7 @@ import { ToastContainer } from 'react-toastify';
 
 const App = () => {
 
-  const url = "https://tomato-backend-li9h.onrender.com";
+  const url = "https://tomato-store-backend.vercel.app";
 
   return (
     <div>

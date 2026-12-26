@@ -4,7 +4,7 @@ import axios from 'axios';
 
 const StoreContextProvider = (props) => {
 
-    const backendUrl = "https://tomato-backend-li9h.onrender.com";
+    const backendUrl = "https://tomato-store-backend.vercel.app";
 
     const [token, setToken] = useState("");
     const [foodList, setFoodList] = useState([])

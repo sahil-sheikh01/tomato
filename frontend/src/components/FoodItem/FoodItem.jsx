@@ -5,12 +5,12 @@ import { StoreContext } from '../../context/StoreContext';
 
 const FoodItem = ({id, name, price, description, image}) => {
 
-    const {cartItems, addToCart, removeFromCart, backendUrl} = useContext(StoreContext);
+    const {cartItems, addToCart, removeFromCart } = useContext(StoreContext);
 
   return (
     <div className='food-item'>
         <div className="image-container">
-            <img className='food-image' src={backendUrl + "/images/" + image} alt="" />
+            <img className='food-image' src={image} alt="" />
             {
                 !cartItems[id] ? 
                 <img className='add-icon' onClick={() => addToCart(id)} src={assets.add_icon_white} />

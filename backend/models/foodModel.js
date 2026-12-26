@@ -17,6 +17,10 @@ const foodSchema = new mongoose.Schema({
         type: String,
         required: true
     },
+    imageId: {
+        type: String,
+        required: true
+    },
     category: {
         type: String,
         required: true
